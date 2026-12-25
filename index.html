@@ -962,6 +962,7 @@ main.side{--subh:68px}.sub{position:sticky;top:var(--tabh);display:flex;gap:10px
 <footer class="band"><div class="wrap">
 <p>Made by <a href="https://maljahmi.github.io/">Mohamed Aljahmi</a>, Queens College, CUNY. Last updated December 25, 2026.</p>
 <p><a href="#sources">Sources</a> &nbsp; <a href="#terms-1">What the words mean</a> &nbsp; <a href="https://github.com/Maljahmi/polisci-phd-placement/issues" rel="noopener" target="_blank">Report an error</a></p>
+<p class="note">Visits are counted with <a href="https://www.goatcounter.com/" rel="noopener" target="_blank">GoatCounter</a>, without cookies or personal data.</p>
 </div></footer>
 
 <div class="tip" id="tip"></div>
@@ -1424,5 +1425,6 @@ function draw(){hi=Math.max(...D.p.filter(r=>r[k]).map(r=>r[k][2]))+4;tk=[1,32,6
  $('ddrows').innerHTML='<div class="ddx" aria-hidden="true"><span></span><div>'+tk.map((n,i)=>`<span style="left:${x(n)}%">${M[i]}</span>`).join('')+'</div><b>Usual</b></div>'+P.map(r=>{const v=r[k];return `<button type="button" class="ddr" data-n="${r.n}" aria-pressed="${r.n===on}" aria-label="${say(r)}"><span>${r.n}</span><span class="ddp" style="--d:var(${k==='a'?'--c1':'--c3'})">${tk.map(n=>`<u style="left:${x(n)}%"></u>`).join('')}<i style="left:${x(v[0])}%;width:${x(v[2])-x(v[0])}%"></i><s style="left:${x(v[1])}%"></s></span><b>${sh(v[1])}</b></button>`}).join('');$('ddsay').textContent=say(P.find(r=>r.n===on))}
 $('ddrows').addEventListener('click',e=>{const b=e.target.closest('.ddr');if(!b)return;on=b.dataset.n;$('ddrows').querySelectorAll('.ddr').forEach(q=>q.setAttribute('aria-pressed',q===b));$('ddsay').textContent=b.getAttribute('aria-label')});
 [['ddk',v=>k=v,'k'],['dds',v=>by=v,'s']].forEach(([id,f,a])=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;f(b.dataset[a]);$(id).querySelectorAll('button').forEach(q=>q.setAttribute('aria-pressed',q===b));draw()}));draw()})</script>
+<script>window.goatcounter={no_onload:true};addEventListener('load',()=>{let was='';const hit=()=>{const v=document.querySelector('.view:not([hidden])'),n='/polisci-phd-placement/'+(v?v.dataset.view:'');if(n===was||!window.goatcounter.count)return;was=n;window.goatcounter.count({path:n,title:document.title})};const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://maljahmi.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';s.onload=()=>setTimeout(hit,300);document.head.append(s);addEventListener('hashchange',()=>setTimeout(hit,300))})</script>
 </body>
 </html>
