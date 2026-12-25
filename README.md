@@ -1,4 +1,4 @@
-# Political science PhD placement
+# Political science, from undergraduate to tenure
 
 An interactive guide to political science PhD programs in the United States: getting in, choosing a program, who hires whom, publishing, the job market and tenure.
 
