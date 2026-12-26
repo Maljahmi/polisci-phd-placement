@@ -20,7 +20,7 @@ The site has eight tabs. The first is a simulator: enter a program, field and pu
 - Warner and Stecula (2024), [doi:10.7910/DVN/FO7JBZ](https://doi.org/10.7910/DVN/FO7JBZ)
 - IPEDS (US Department of Education) and the Survey of Graduate Students and Postdoctorates (National Science Foundation)
 - American Political Science Association job reports and Graduate Placement Survey
-- Decision dates: [GradCafe](https://www.thegradcafe.com/) posts, collected and cleaned by [Yerim Oh](https://ye-rim-oh.github.io/gradcafe-2020-2026-trend-note/), used with permission
+- Decision dates: [GradCafe](https://www.thegradcafe.com/) and [Yerim Oh](https://ye-rim-oh.github.io/gradcafe-2020-2026-trend-note/)
 - Crossref, department pages and public CVs, read in December 2026
 
 ## What is in this repository
