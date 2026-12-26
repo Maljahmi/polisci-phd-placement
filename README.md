@@ -1,10 +1,10 @@
 # Political science, from undergraduate to tenure
 
-An interactive guide to political science PhD programs in the United States: getting in, choosing a program, who hires whom, publishing, the job market and tenure.
+An interactive guide to political science PhD programs in the United States: getting in, choosing a program, who hires whom, publishing, the job market, tenure and work beyond academia.
 
 **Website:** https://maljahmi.github.io/polisci-phd-placement/
 
-The site has eight tabs. The first is a simulator: enter a program, field and publication record to see where the model expects 100 people with that record to end up. The next six follow a career in order. The last explains the words, sources and tests.
+The site has nine tabs. The first is a simulator: enter a program, field and publication record to see where the model expects 100 people with that record to end up. The next seven follow a career in order. The last explains the words, sources and tests.
 
 ## Read this first
 
@@ -21,6 +21,7 @@ The site has eight tabs. The first is a simulator: enter a program, field and pu
 - IPEDS (US Department of Education) and the Survey of Graduate Students and Postdoctorates (National Science Foundation)
 - American Political Science Association job reports and Graduate Placement Survey
 - Decision dates: [GradCafe](https://www.thegradcafe.com/) and [Yerim Oh](https://ye-rim-oh.github.io/gradcafe-2020-2026-trend-note/)
+- Pay: National Science Foundation ([Survey of Doctorate Recipients 2023](https://ncses.nsf.gov/pubs/nsf25321), [Survey of Earned Doctorates 2024](https://ncses.nsf.gov/pubs/nsf25349)), US government pay tables and salary websites listed on the site
 - Crossref, department pages and public CVs, read in December 2026
 
 ## What is in this repository
