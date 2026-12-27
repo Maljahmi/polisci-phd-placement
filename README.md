@@ -4,7 +4,7 @@ An interactive guide to political science PhD programs in the United States: get
 
 **Website:** https://maljahmi.github.io/polisci-phd-placement/
 
-The site opens on a start page that says why it was made, what it can't tell you and how to use it. The simulator takes a program, field and publication record and shows where the model expects 100 people with that record to end up. The next seven tabs follow a career in order. The last explains the words, sources and tests.
+The site opens on a start page that says why it was made, what it can't tell you and how to use it. The simulator takes a program, field and publication record and shows where the model expects 100 people with that record to end up. You can also compare the same record at several schools. The next seven tabs follow a career in order. The last explains the words, sources and tests.
 
 ## Read this first
 
@@ -22,7 +22,8 @@ The site opens on a start page that says why it was made, what it can't tell you
 - American Political Science Association job reports and Graduate Placement Survey
 - Decision dates: [GradCafe](https://www.thegradcafe.com/) and [Yerim Oh](https://ye-rim-oh.github.io/gradcafe-2020-2026-trend-note/)
 - Pay: National Science Foundation ([Survey of Doctorate Recipients 2023](https://ncses.nsf.gov/pubs/nsf25321), [Survey of Earned Doctorates 2024](https://ncses.nsf.gov/pubs/nsf25349)), US government pay tables and salary websites listed on the site
-- Crossref, department pages and public CVs, read in December 2026
+- Professors by subfield: department faculty pages and public CVs, read in December 2026. American politics comes from [Where do Americanists get their PhDs?](https://maljahmi.github.io/phd-origins.html)
+- Crossref, department placement pages and graduates' public CVs, read in December 2026
 
 ## What is in this repository
 
