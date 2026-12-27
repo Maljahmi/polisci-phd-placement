@@ -4,7 +4,7 @@ An interactive guide to political science PhD programs in the United States: get
 
 **Website:** https://maljahmi.github.io/polisci-phd-placement/
 
-The site has nine tabs. The first is a simulator: enter a program, field and publication record to see where the model expects 100 people with that record to end up. The next seven follow a career in order. The last explains the words, sources and tests.
+The site opens on a start page that says why it was made, what it can't tell you and how to use it. The simulator takes a program, field and publication record and shows where the model expects 100 people with that record to end up. The next seven tabs follow a career in order. The last explains the words, sources and tests.
 
 ## Read this first
 
